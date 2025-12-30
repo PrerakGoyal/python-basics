@@ -1,0 +1,10 @@
+name = input("Enter your name: ")
+age = input("Enter your age: ")
+dob=input("Enter your date of birth:")
+print("Hello", name)
+print("Your age is", age, "years", sep="-")
+print("Your DOB is", dob, "years", sep="/")
+print("You will turn", end=" ")
+print(int(age) + 1, "after the DOB")
+
+print("My name is {} and I am {} years old.".format(name, age))
